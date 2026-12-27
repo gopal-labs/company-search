@@ -2,7 +2,7 @@
 
 A search page over 600 made-up companies that finds the right one even when the name isn't typed exactly as registered. Built for the FileSure assignment, for CAs, lawyers and business owners.
 
-**Live page:** add your link here
+**Live page:** https://comp-search-uasl.onrender.com/
 
 ## What you can type
 
